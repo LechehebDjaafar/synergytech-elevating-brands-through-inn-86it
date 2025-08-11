@@ -1,0 +1,29 @@
+{
+  "name": "synergytech---elevating-brands-through-innovative-digital-experiences",
+  "version": "1.0.0",
+  "description": "SynergyTech is a creative technology agency delivering cutting-edge digital solutions that transform businesses and enhance brand experiences for Fortune 500 clients.",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "dev": "npx live-server"
+  },
+  "keywords": [
+    "static-site",
+    "html",
+    "css",
+    "javascript",
+    "responsive",
+    "ai-generated"
+  ],
+  "author": "AI Site Generator",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/repo.git"
+  },
+  "homepage": "https://username.github.io/repo/",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

@@ -1,0 +1,22 @@
+/* style.css */
+:root {
+    --primary-color: #002D62; /* Navy */
+    --secondary-color: #FFD700; /* Gold */
+    --text-color: #fff;
+    --accent-color: #f5f5f5;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+.sticky-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--primary-color);
+    z-index: 1000;
+}
+/* ... rest of the CSS for responsive design, animations, etc.  */
